@@ -1,0 +1,16 @@
+{
+  "name": "document-citation-graph",
+  "version": "0.1.0",
+  "description": "Starter web app for visualizing citation links between documents.",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "check": "node --check server/index.js && node --check server/data/sampleGraph.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.6.1"
+  }
+}
